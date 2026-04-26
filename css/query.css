@@ -1,0 +1,209 @@
+@media (max-width: 35rem) {
+header.first-header {
+    padding-top: 100px;
+}
+
+.content {
+    max-width: 100%;
+}
+header h1 {
+    font-size: 3.05rem;
+    line-height: 4.6875rem;
+
+}
+
+ header form {
+    max-width: 100%;
+    text-align: left;
+} 
+
+header p {
+    font-size: 1.25rem;
+    line-height: 2.0313rem;
+    padding-inline: 10px;
+}
+.featured-title{
+        font-size: 2rem;
+}
+.sub-text {
+    max-width: 450px;
+    font-size: 1.125rem;
+}
+section.service .featured-title {
+        font-size: 2rem;
+    
+}
+
+ section.service .sub-text {
+    max-width: 450px;
+}
+.custom {
+    background-color: white;
+    position: absolute;
+    bottom: 3%;
+    left: -2%;
+}
+.custom-two {
+    background-color: white;
+    position: absolute;
+    bottom: 0%;
+    left: 70%;
+}
+section.test h2{
+font-size: 1.875rem;
+}
+section.test p{
+padding-inline: 5px;
+}
+section.faq h2{
+font-size: 40px;
+}
+section.contact::before {
+display: none;
+
+}
+
+section.contact::after {
+    display: none;
+
+}
+ section.contact .another-card::before{
+
+display: none;
+   
+ }
+ section.contact .another-card::after{
+   display: none;
+ }
+
+}
+@media (min-width: 48rem) {
+    .content {
+    max-width: 100%;
+}
+header h1 {
+    line-height: 4.6875rem;
+
+}
+
+ header form {
+    max-width: 100%;
+    text-align: left;
+} 
+.custom-two {
+    background-color: white;
+    position: absolute;
+    bottom: 0%;
+    left: 76%;
+}
+section.contact::before {
+display: none;
+
+}
+
+section.contact::after {
+    display: none;
+
+}
+ section.contact .another-card::before{
+
+display: none;
+   
+ }
+ section.contact .another-card::after{
+   display: none;
+ }
+}
+@media (min-width: 62rem) {
+.custom-two {
+    background-color: white;
+    position: absolute;
+    bottom: 0%;
+    left: 82%;
+}
+}
+@media (min-width: 62rem) {
+    .content {
+    max-width: 60%;
+    padding-block: 30px;
+}
+
+header h1 {
+    font-size: 3.75rem;
+    line-height: 4.6875rem;
+
+}
+
+header p {
+    color: var(--second-color);
+    font-size: 1.25rem;
+    line-height: 2.0313rem;
+    padding-inline: 30px;
+    padding-bottom: 20px;
+
+}
+
+ header form {
+    max-width: 60%;
+}
+
+.featured-title {
+    letter-spacing: 0.3px;
+    font-size: 3.125rem;
+    line-height: 48px;
+   
+}
+.sub-text {
+    max-width: 650px;
+    font-size: 1.125rem;
+}
+
+ section.service .featured-title {
+    letter-spacing: 0.3px;
+    font-size: 50px;
+    line-height: 48px;
+    
+}
+
+ section.service .sub-text {
+    max-width: 650px;
+    font-size: 19px; 
+}
+.custom {
+    position: absolute;
+    bottom: 3%;
+    left: -5%;
+}
+.custom-two {
+    position: absolute;
+    bottom: 3%;
+    left: 82%;
+}
+section.faq h2{
+color: var(--main-color);
+font-size: 50px;
+}
+section.faq p{
+font-size: 18px;
+}
+section.test h2{
+font-size: 3.125rem;
+}
+section.contact::before {
+display: block;
+
+}
+
+section.contact::after {
+display: block;
+
+}
+ section.contact .another-card::before{
+
+display: block;
+   
+ }
+ section.contact .another-card::after{
+display: block;
+ }
+}
